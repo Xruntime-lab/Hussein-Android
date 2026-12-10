@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hussein</string>
+    <string name="offline_title">No connection</string>
+    <string name="offline_msg">Check your internet and try again.</string>
+    <string name="retry">Retry</string>
+    <string name="downloading">Download started…</string>
+    <string name="need_storage">Allow storage access, then tap the download again.</string>
+</resources>

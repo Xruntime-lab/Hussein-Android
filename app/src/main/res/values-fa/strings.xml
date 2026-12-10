@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hussein</string>
+    <string name="offline_title">اتصال برقرار نیست</string>
+    <string name="offline_msg">اینترنت خودت رو بررسی کن و دوباره امتحان کن.</string>
+    <string name="retry">تلاش دوباره</string>
+    <string name="downloading">دانلود شروع شد…</string>
+    <string name="need_storage">اجازه‌ی دسترسی به حافظه رو بده و دوباره روی دانلود بزن.</string>
+</resources>
