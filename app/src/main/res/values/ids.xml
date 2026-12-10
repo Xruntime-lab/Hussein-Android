@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Tag key used by ImageLoader to avoid recycled ImageViews showing stale bitmaps. -->
+    <item name="img_tag_url" type="id" />
+</resources>
