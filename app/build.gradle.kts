@@ -15,6 +15,10 @@ android {
         versionName = "3.0.0"
     }
 
+    buildFeatures {
+        buildConfig = true
+    }
+
     signingConfigs {
         create("release") {
             val path = System.getenv("KEYSTORE_PATH")
